@@ -1,0 +1,30 @@
+﻿Run N  (source attempt: attempt-20261202-225752-4da6e1)
+Status:  Native Workbench solve and exports complete: N silicon 300 um 60 um
+         Both native analyses and required metric exports completed.
+Elapsed: 177.734 s
+
+=== Workbench ===
+2026-12-02 22:58:01  Loading Engineering Data, linked analyses and EMIB_bridge_300um.step
+2026-12-02 22:58:03  Starting Mechanical; mesh and solve progress is in mechanical.log
+2026-12-02 23:00:46  Saved native project and validated both exports
+
+=== Mechanical ===
+2026-12-02 22:58:19  Identified 38 bodies by STEP name and 0 by unique bounds; coordinate scale 1 mm/unit.
+2026-12-02 22:58:19  Detected 2 Mechanical analyses: Steady-State Thermal (physics=Thermal, type=Static), Static Structural (physics=Mechanical, type=Static)
+2026-12-02 22:58:23  Validated 38 material assignments, geometry scopes, seven heat sources and 130.13 W
+2026-12-02 22:59:22  Matched 78 active bonded faces, using Mechanical's program-controlled conductance and formulation.
+2026-12-02 22:59:47  Generating linear mesh, with 14 x 6 cells in the bridge plane and 6 through thickness.
+2026-12-02 22:59:52  Bridge_3_FPGA_DRAM: 504 cells, 6 through-thickness layers
+2026-12-02 22:59:52  Bridge_1_CPU_FPGA: 504 cells, 6 through-thickness layers
+2026-12-02 22:59:52  Bridge_2_CPU_DRAM: 504 cells, 6 through-thickness layers
+2026-12-02 22:59:52  Meshed all 38 bodies
+2026-12-02 22:59:52  Solving Steady-State Thermal
+2026-12-02 23:00:17  Solver returned with status Done
+2026-12-02 23:00:17  Exported thermal native metrics
+2026-12-02 23:00:17  Setting the three substrate corner supports after thermal export
+2026-12-02 23:00:17  Verified corner displacements: XYZ, YZ and Z fixed respectively; other axes free
+2026-12-02 23:00:17  Importing solved body temperatures into Static Structural
+2026-12-02 23:00:20  Imported body temperature state: Solved
+2026-12-02 23:00:20  Solving Static Structural
+2026-12-02 23:00:45  Solver returned with status Done
+2026-12-02 23:00:45  Exported structural native metrics

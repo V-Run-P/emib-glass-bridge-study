@@ -1,0 +1,30 @@
+﻿Run C  (source attempt: attempt-20261202-222402-2ed133)
+Status:  Native Workbench solve and exports complete: C glass 300 um 40 um
+         Both native analyses and required metric exports completed.
+Elapsed: 182.365 s
+
+=== Workbench ===
+2026-12-02 22:24:13  Loading Engineering Data, linked analyses and EMIB_bridge_300um.step
+2026-12-02 22:24:15  Starting Mechanical; mesh and solve progress is in mechanical.log
+2026-12-02 22:27:02  Saved native project and validated both exports
+
+=== Mechanical ===
+2026-12-02 22:24:33  Identified 38 bodies by STEP name and 0 by unique bounds; coordinate scale 1 mm/unit.
+2026-12-02 22:24:33  Detected 2 Mechanical analyses: Steady-State Thermal (physics=Thermal, type=Static), Static Structural (physics=Mechanical, type=Static)
+2026-12-02 22:24:37  Validated 38 material assignments, geometry scopes, seven heat sources and 130.13 W
+2026-12-02 22:25:37  Matched 78 active bonded faces, using Mechanical's program-controlled conductance and formulation.
+2026-12-02 22:26:02  Generating linear mesh, with 14 x 6 cells in the bridge plane and 6 through thickness.
+2026-12-02 22:26:08  Bridge_3_FPGA_DRAM: 504 cells, 6 through-thickness layers
+2026-12-02 22:26:08  Bridge_1_CPU_FPGA: 504 cells, 6 through-thickness layers
+2026-12-02 22:26:08  Bridge_2_CPU_DRAM: 504 cells, 6 through-thickness layers
+2026-12-02 22:26:08  Meshed all 38 bodies
+2026-12-02 22:26:08  Solving Steady-State Thermal
+2026-12-02 22:26:32  Solver returned with status Done
+2026-12-02 22:26:32  Exported thermal native metrics
+2026-12-02 22:26:32  Setting the three substrate corner supports after thermal export
+2026-12-02 22:26:32  Verified corner displacements: XYZ, YZ and Z fixed respectively; other axes free
+2026-12-02 22:26:32  Importing solved body temperatures into Static Structural
+2026-12-02 22:26:35  Imported body temperature state: Solved
+2026-12-02 22:26:35  Solving Static Structural
+2026-12-02 22:27:01  Solver returned with status Done
+2026-12-02 22:27:01  Exported structural native metrics

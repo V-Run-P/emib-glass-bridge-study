@@ -1,0 +1,3 @@
+case_id,bridge_material,thickness_um,microbump_pitch_um,physics,result_set,B1_volume_mm3,B1_elements,metric,native_value,unit
+L,silicon,100,60,thermal,1,1.61,168,cpu_peak_C,92.6389389038,degC
+L,silicon,100,60,thermal,1,1.61,168,B1_mean_C,86.0469903378,degC

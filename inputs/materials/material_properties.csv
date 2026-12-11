@@ -1,0 +1,14 @@
+Workbench material,CAD body assignment,Young modulus MPa,Poisson ratio,CTE per K,Stress-free reference C,kx W per m K,ky W per m K,kz W per m K
+P1 Sweep - Organic base,Organic_Substrate_Base,20000,0.3,1.6e-05,25,30.4,30.4,0.38
+P1 Sweep - Buildup cap,Organic_Buildup_Cap,7500,0.3,3e-05,25,0.3,0.3,0.3
+P1 Sweep - Silicon,*_Silicon in all cases; Bridge_* in silicon cases,129000,0.28,3.2e-06,25,149,149,149
+P1 Sweep - EN-A1 glass,Bridge_* in glass cases,77000,0.22,3.8e-06,25,1,1,1
+P1 Sweep - Background attach,CPU_Package_Attach_Effective; FPGA_Package_Attach_Effective; DRAM_Package_Attach_Effective,8848.230016,0.3209424778,2.490575222e-05,25,0.9566029542,0.9566029542,2.756681258
+P1 Sweep - Effective BEOL,*_BEOL_Effective,65000,0.28,1.2e-05,25,61.17,61.17,1.62
+P1 Sweep - Intertier bond,DRAM_Intertier_Bond_*,10000,0.3,2.5e-05,25,0.9,0.9,0.9
+P1 Sweep - TIM gel proxy,TIM1_CPU; TIM1_FPGA; TIM1_DRAM; TIM2,0.12,0.45,0.00025,25,3,3,3
+P1 Sweep - Copper lid,Lid_Copper,117000,0.33,1.69e-05,25,400,400,400
+P1 Sweep - Aluminum sink,Heatsink_Aluminum,69000,0.33,2.35e-05,25,201,201,201
+P1 Sweep - Dense attach 40 um,Dense_Attach_* for 40 um pitch,13301.4376,0.3258904862,2.441095138e-05,25,1.323721467,1.323721467,12.50425786
+P1 Sweep - Dense attach 50 um,Dense_Attach_* for 50 um pitch,11392.92007,0.3237699112,2.462300888e-05,25,1.149996004,1.149996004,8.326725033
+P1 Sweep - Dense attach 60 um,Dense_Attach_* for 60 um pitch,10356.19449,0.3226179939,2.473820061e-05,25,1.066540748,1.066540748,6.05744794

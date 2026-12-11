@@ -1,0 +1,2 @@
+case_id,metric,native_value,unit,roi_volume_mm3,coarse_MPa,fine_minus_coarse_MPa
+L,B1_tip_mean_S1_recovered_MPa,64.1208990720,MPa,0.0575,64.1015848730,0.019314199087

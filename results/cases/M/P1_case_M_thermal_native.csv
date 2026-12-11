@@ -1,0 +1,3 @@
+case_id,bridge_material,thickness_um,microbump_pitch_um,physics,result_set,B1_volume_mm3,B1_elements,metric,native_value,unit
+M,glass,300,60,thermal,1,4.83,504,cpu_peak_C,92.7243576050,degC
+M,glass,300,60,thermal,1,4.83,504,B1_mean_C,83.0339659566,degC

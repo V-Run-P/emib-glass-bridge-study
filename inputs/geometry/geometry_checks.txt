@@ -1,0 +1,6 @@
+EMIB_bridge_100um.step: 38 valid solids, all 703 pairs disjoint in volume. Bridge top 0.980 mm, floor 0.880 mm, 100 µm thick. Substrate 482.5142 mm³, each bridge 1.6100 mm³.
+Full pocket floor/walls and cap contact; six 7 mm² × 0.04 mm attach pads. Original die-attach volumes reconstructed by partition; 25 unaffected solids identical by intersection. Total occupied volume and 40 × 35 × 14.225 mm envelope preserved.
+EMIB_bridge_200um.step: 38 valid solids, all 703 pairs disjoint in volume. Bridge top 0.980 mm, floor 0.780 mm, 200 µm thick. Substrate 477.6842 mm³, each bridge 3.2200 mm³.
+Full pocket floor/walls and cap contact; six 7 mm² × 0.04 mm attach pads. Original die-attach volumes reconstructed by partition; 25 unaffected solids identical by intersection. Total occupied volume and 40 × 35 × 14.225 mm envelope preserved.
+EMIB_bridge_300um.step: 38 valid solids, all 703 pairs disjoint in volume. Bridge top 0.980 mm, floor 0.680 mm, 300 µm thick. Substrate 472.8542 mm³, each bridge 4.8300 mm³.
+Full pocket floor/walls and cap contact; six 7 mm² × 0.04 mm attach pads. Original die-attach volumes reconstructed by partition; 25 unaffected solids identical by intersection. Total occupied volume and 40 × 35 × 14.225 mm envelope preserved.

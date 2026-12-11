@@ -1,0 +1,2 @@
+case_id,bridge_material,thickness_um,microbump_pitch_um,physics,result_set,B1_volume_mm3,B1_elements,metric,native_value,unit
+M,glass,300,60,structural,1,4.83,504,B1_whole_mean_SYY_MPa,17.1717488184,MPa
