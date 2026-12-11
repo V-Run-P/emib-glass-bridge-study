@@ -176,4 +176,4 @@ Thanks to Prof. Mohan and TAs Sai and Chenhao for the course and for many useful
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the authors.
+Released under the MIT License. See [LICENSE](LICENSE).
